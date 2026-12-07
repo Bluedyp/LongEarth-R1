@@ -13,6 +13,7 @@ Yupan Ding · Jing Xiao · Zhenyuan Zhang · Chaofeng Chen · Liang Liao · Gui-
 
 ## 🔥 News
 
+- **[2026.12.07]** 🚀 LongEarth-Bench is now publicly available!
 - **[2026.12.01]** 🎉 LongEarth-R1 has been accepted to AAAI 2027!
 
 ---
