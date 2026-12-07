@@ -63,7 +63,7 @@ Each record includes an ID, source dataset, task ID and name, ordered image path
 ```text
 .
 ├── assets/
-│   └── .gitkeep
+│   └── README.md
 ├── dataset/
 │   ├── train.json
 │   ├── test.json
@@ -72,17 +72,17 @@ Each record includes an ID, source dataset, task ID and name, ordered image path
 │   ├── download_sources.sh
 │   └── rebuild_images.py
 ├── evaluation/
-│   └── .gitkeep
+│   └── README.md
 ├── scripts/
-│   └── .gitkeep
+│   └── README.md
 ├── training/
-│   └── .gitkeep
+│   └── README.md
 ├── CITATION.cff
 ├── README.md
 └── requirements.txt
 ```
 
-Each reserved directory contains an empty `.gitkeep` marker so Git tracks and displays it on GitHub.
+Each reserved directory contains a short README.md so it remains visible on GitHub and explains what belongs there.
 
 ## Reconstruct the referenced imagery
 

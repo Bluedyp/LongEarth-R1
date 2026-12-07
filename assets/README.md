@@ -1,0 +1,1 @@
+Project figures and visual assets will be placed here when they are ready.
