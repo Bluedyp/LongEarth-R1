@@ -82,3 +82,23 @@ By default the images are placed under `dataset/images/` beside the released JSO
 With `--output /path/to/dataset`, resolve `video` paths against that root.
 Use `--sources` to prepare one provider at a time, or `--overwrite` to
 regenerate existing files.
+
+
+
+<div align="center">
+
+# LongEarth-R1
+
+### Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning
+
+**AAAI 2027**
+
+[![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b)](https://arxiv.org/abs/2608.13344)
+[![AAAI](https://img.shields.io/badge/AAAI-2027-2980b9)](https://aaai.org/)
+[![Model](https://img.shields.io/badge/HuggingFace-Model-ffcc00)](https://huggingface.co/)
+[![Dataset](https://img.shields.io/badge/HuggingFace-Dataset-ffcc00)](https://huggingface.co/)
+
+<img src="assets/teaser.png" width="95%">
+
+</div>
+
