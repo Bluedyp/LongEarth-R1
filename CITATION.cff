@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning"
+type: article
+year: 2026
+doi: 10.48550/arXiv.2608.13344
+url: https://arxiv.org/abs/2608.13344
+authors:
+  - family-names: Ding
+    given-names: Yupan
+  - family-names: Xiao
+    given-names: Jing
+  - family-names: Zhang
+    given-names: Zhenyuan
+  - family-names: Chen
+    given-names: Chaofeng
+  - family-names: Liao
+    given-names: Liang
+  - family-names: Xia
+    given-names: Gui-Song
+  - family-names: Wang
+    given-names: Mi
