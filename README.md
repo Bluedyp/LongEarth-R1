@@ -20,22 +20,23 @@ Yupan Ding · Jing Xiao · Zhenyuan Zhang · Chaofeng Chen · Liang Liao · Gui-
 
 ## Overview
 
-LongEarth-R1 studies long-horizon reasoning over satellite image sequences. The accompanying **LongEarth-Bench** benchmark contains 120,367 question–answer examples covering geographic change, spatial reasoning, temporal anomalies, and prediction. Unlike single-image benchmarks, its questions require models to connect evidence across ordered observations.
+LongEarth-R1 studies long-horizon reasoning over satellite image sequences. The accompanying **LongEarth-Bench** benchmark contains **120,367 question–answer (QA) pairs** and **409,579 unique image files**, including derived images. Sequences average **15.77 frame positions** and contain up to **30** positions. Unlike single-image benchmarks, its questions require models to connect evidence across ordered observations.
 
 This repository currently provides the benchmark splits, source-image preparation metadata, and utilities for reconstructing the referenced imagery. The paper describes the benchmark and the LongEarth-R1 training approach.
 
 ## Benchmark at a glance
 
-| Split | Questions | Frame references |
-|---|---:|---:|
-| Train | 101,940 | 1,624,430 |
-| Test | 18,427 | 274,273 |
-| **Total** | **120,367** | **1,898,703** |
+| Split | QA pairs | Frame positions | Unique image files | Unique sequences | Average frames | Maximum frames |
+|---|---:|---:|---:|---:|---:|---:|
+| Train | 101,940 | 1,624,430 | 362,386 | 82,413 | 15.94 | 30 |
+| Test | 18,427 | 274,273 | 47,193 | 14,406 | 14.88 | 30 |
+| **Total** | **120,367** | **1,898,703** | **409,579** | **96,819** | **15.77** | **30** |
 
 - **12 tasks** across evolution summarization, spatial reasoning, anomaly identification, and logical prediction.
 - **Five source datasets:** DynamicEarthNet, SpaceNet 7, SDSU Midwest Flood 2019, FLAIR #2, and PASTIS-R.
-- The paper reports approximately **117k unique images**; sequences average **15.14 frames** and extend to **30 frames**.
-- Split, source, task, and image-recipe counts are recorded in `dataset/release_info.json`.
+- **30,000 training samples** include structured reasoning traces linking evidence to answers.
+
+Frame positions include **2,051 missing-frame placeholders**. Unique image files are deduplicated by normalized path, exclude placeholders, and include derived images. Unique sequences are deduplicated by ordered image-path sequence. Split, source, task, and image-recipe counts are recorded in `dataset/release_info.json`.
 
 ## Dataset access
 
